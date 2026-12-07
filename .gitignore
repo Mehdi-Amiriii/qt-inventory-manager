@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.qtcreator/
+
+# Qt Creator per-user settings
+*.pyproject.user
+*.user
+
+# Local data - never commit real shop data
+*.db
+*.db-journal
+export.csv
+backups/
+
+# Build output
+build/
+dist/
+installer/build/
+installer/dist/
+installer/*.exe
+*.log

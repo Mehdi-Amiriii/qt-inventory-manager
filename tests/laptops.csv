@@ -1,0 +1,17 @@
+brand,model,cpu,ram_gb,storage_gb,storage_type,vga,monitor_size,has_touch,has_backlit_keyboard,other_features,price,stock
+DELL,7270,i5,8,256,SSD,UHD 520,12.5,0,1,finger-sim-sd-hdmi-bt,42000000,1
+DELL,7280,i5,8,256,SSD,UHD 520,12.5,0,1,finger-sim-sd-hdmi-bt,42000000,1
+DELL,7390,i7,8,256,SSD,UHD 620,13.3,1,1,sim-sd-hdmi-bt,59000000,1
+DELL,5520,i5,8,256,SSD,IRIS-XE,15.6,0,1,sim-sd-hdmi-bt,69000000,1
+DELL,5580,i7,8,256,SSD,UHD 520,15.6,1,0,sim-sd-hdmi-bt,55000000,1
+DELL,7480,i7,8,256,SSD,UHD 620,14,0,1,sim-sd-hdmi-bt,55000000,1
+DELL,5285,i5,8,256,SSD,UHD 620,13,0,1,sim-sd-hdmi-bt,53000000,1
+DELL,5290,i7,8,256,SSD,UHD 620,13,0,1,sim-sd-hdmi-bt,65000000,1
+RAM,,4GB DDR3,,4,,DDR3,,,0,0,,1800000,1
+RAM,,8GB DDR3,,8,,DDR3,,,0,0,,4000000,1
+RAM,,16GB DDR3,,16,,DDR3,,,0,0,,8000000,1
+RAM,,4GB DDR4,,4,,DDR4,,,0,0,,4000000,1
+RAM,,8GB DDR4,,8,,DDR4,,,0,0,,8000000,1
+RAM,,16GB DDR4,,16,,DDR4,,,0,0,,15000000,1
+SSD,,256GB M2,,,256,M2,,,0,0,,9500000,1
+SSD,,512GB M2,,,512,M2,,,0,0,,16000000,1
